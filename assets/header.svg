@@ -1,0 +1,135 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Blake Stewart — Cloud Engineering, FinOps, Infrastructure Automation</title>
+  <desc id="desc">A dark architectural banner with ghost blue and sage accents, displaying Blake Stewart and his professional focus.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080F13"/>
+      <stop offset="1" stop-color="#142127"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BCDDC" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8BCDDC" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A9C9B0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A9C9B0" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1280" height="320" fill="url(#bgGrad)"/>
+
+  <!-- grid -->
+  <g opacity="0.10">
+    <path d="M0 40H1280" stroke="#E6EDF0"/>
+    <path d="M0 80H1280" stroke="#E6EDF0"/>
+    <path d="M0 120H1280" stroke="#E6EDF0"/>
+    <path d="M0 160H1280" stroke="#E6EDF0"/>
+    <path d="M0 200H1280" stroke="#E6EDF0"/>
+    <path d="M0 240H1280" stroke="#E6EDF0"/>
+    <path d="M0 280H1280" stroke="#E6EDF0"/>
+
+    <path d="M80 0V320" stroke="#E6EDF0"/>
+    <path d="M160 0V320" stroke="#E6EDF0"/>
+    <path d="M240 0V320" stroke="#E6EDF0"/>
+    <path d="M320 0V320" stroke="#E6EDF0"/>
+    <path d="M400 0V320" stroke="#E6EDF0"/>
+    <path d="M480 0V320" stroke="#E6EDF0"/>
+    <path d="M560 0V320" stroke="#E6EDF0"/>
+  </g>
+
+  <!-- left icon block -->
+  <g transform="translate(68 56)">
+    <!-- light beam -->
+    <path d="M96 62L360 26V104L96 86Z" fill="url(#beamGrad)"/>
+    <path d="M108 138L320 132V156L108 150Z" fill="url(#sageGrad)"/>
+
+    <!-- geometric lighthouse/structure -->
+    <g stroke="#8BCDDC" stroke-width="2.2" fill="none" stroke-linecap="square">
+      <path d="M18 180L40 74H82L104 180"/>
+      <path d="M28 74H92V38H28Z"/>
+      <path d="M20 38L60 10L100 38"/>
+      <path d="M8 180H114"/>
+      <path d="M60 10V0"/>
+      <path d="M46 180V146H74V180"/>
+      <path d="M44 38V74"/>
+      <path d="M76 38V74"/>
+      <path d="M24 90H96"/>
+      <ellipse cx="60" cy="56" rx="10" ry="14"/>
+    </g>
+
+    <!-- accent dots -->
+    <circle cx="142" cy="48" r="3" fill="#8BCDDC" opacity="0.9"/>
+    <circle cx="158" cy="48" r="3" fill="#A9C9B0" opacity="0.9"/>
+    <circle cx="174" cy="48" r="3" fill="#8BCDDC" opacity="0.45"/>
+  </g>
+
+  <!-- top labels -->
+  <text x="430" y="74" fill="#8BCDDC" font-family="'IBM Plex Mono', 'Menlo', monospace" font-size="16" letter-spacing="3.5">
+    CLOUD ENGINEERING / FINOPS / AUTOMATION
+  </text>
+
+  <!-- main name -->
+  <text x="430" y="148" fill="#E6EDF0" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">
+    Blake Stewart
+  </text>
+
+  <!-- subtitle -->
+  <text x="430" y="188" fill="#C8D2D8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500">
+    Infrastructure designed for reliability, accountability, and scale.
+  </text>
+
+  <!-- bottom rule -->
+  <line x1="430" y1="218" x2="980" y2="218" stroke="#8BCDDC" stroke-opacity="0.35"/>
+
+  <!-- metric blocks -->
+  <g transform="translate(430 242)">
+    <rect x="0" y="0" width="154" height="46" rx="8" fill="#0D161B" stroke="#8BCDDC" stroke-opacity="0.22"/>
+    <text x="18" y="20" fill="#A9C9B0" font-family="'IBM Plex Mono', 'Menlo', monospace" font-size="12" letter-spacing="1.5">
+      IMPACT
+    </text>
+    <text x="18" y="35" fill="#E6EDF0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+      94% reduction
+    </text>
+  </g>
+
+  <g transform="translate(604 242)">
+    <rect x="0" y="0" width="170" height="46" rx="8" fill="#0D161B" stroke="#8BCDDC" stroke-opacity="0.22"/>
+    <text x="18" y="20" fill="#A9C9B0" font-family="'IBM Plex Mono', 'Menlo', monospace" font-size="12" letter-spacing="1.5">
+      EXPERIENCE
+    </text>
+    <text x="18" y="35" fill="#E6EDF0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+      3+ years cloud
+    </text>
+  </g>
+
+  <g transform="translate(794 242)">
+    <rect x="0" y="0" width="224" height="46" rx="8" fill="#0D161B" stroke="#8BCDDC" stroke-opacity="0.22"/>
+    <text x="18" y="20" fill="#A9C9B0" font-family="'IBM Plex Mono', 'Menlo', monospace" font-size="12" letter-spacing="1.5">
+      CERTIFICATION
+    </text>
+    <text x="18" y="35" fill="#E6EDF0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+      FinOps Practitioner
+    </text>
+  </g>
+
+  <!-- right-side architectural decoration -->
+  <g opacity="0.35" filter="url(#softGlow)">
+    <path d="M1128 54L1212 112L1128 170L1044 112L1128 54Z" stroke="#8BCDDC" stroke-width="2" fill="none"/>
+    <path d="M1128 74L1184 112L1128 150L1072 112L1128 74Z" stroke="#A9C9B0" stroke-width="1.6" fill="none"/>
+    <path d="M1034 224H1230" stroke="#8BCDDC" stroke-width="1.4" stroke-opacity="0.45"/>
+    <path d="M1070 206V242" stroke="#8BCDDC" stroke-width="1.4" stroke-opacity="0.45"/>
+    <path d="M1188 206V242" stroke="#8BCDDC" stroke-width="1.4" stroke-opacity="0.45"/>
+  </g>
+</svg>
