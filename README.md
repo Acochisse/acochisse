@@ -1,56 +1,73 @@
-![logo](https://github.com/Acochisse/acochisse/assets/61358550/5992e7ab-3664-438c-8a10-7d84f5dede19)
-Hello there!
-My name is **Blake** and I'm a **Cloud FinOps Engineer**  I'm from **United States**, living in **Oklahoma**. You can find me on LinkedIn as [Blake](https://www.linkedin.com/in/leestewart909/).
-# Personal Website 
-[![Website](https://img.shields.io/website?label=https://acochisse.github.io/Personal_Website/&style=for-the-badge&url=https://acochisse.github.io/Personal_Website/)](https://acochisse.github.io/Personal_Website/)
-## ⚡ Languages and Tools
-list of languages and tools I use
+# Blake Stewart
 
-![AWS](https://img.shields.io/badge/-AWS-000000?style=flat&logo=amazon-aws)
-![Azure](https://img.shields.io/badge/-Azure-000000?style=flat&logo=microsoft-azure)
-![C](https://img.shields.io/badge/-C-000000?style=flat&logo=C)
-![Confluence](https://img.shields.io/badge/-Confluence-000000?style=flat&logo=confluence)
-![Docker](https://img.shields.io/badge/-Docker-000000?style=flat&logo=docker)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
-![Jira](https://img.shields.io/badge/-Jira-000000?style=flat&logo=jira)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-000000?style=flat&logo=kubernetes)
-![Node.js](https://img.shields.io/badge/-Node.js-000000?style=flat&logo=node.js)
-![npm](https://img.shields.io/badge/-npm-000000?style=flat&logo=npm)
-![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
-![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react)
+**Cloud Engineering · FinOps · Infrastructure Automation**
 
-## ⚡ GitHub Stats
+Tulsa, Oklahoma, United States
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=Acochisse&count_private=true&show_icons=true&include_all_commits=true)
+[Portfolio](https://acochisse.github.io/Personal_Website/) · [LinkedIn](https://www.linkedin.com/in/blake-l-stewart/)
 
-![Github Contributions](https://github-readme-streak-stats.herokuapp.com/?user=acochisse&hide_border=true)
+---
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=acochisse&hide=TeX&layout=compact)
+I'm an enterprise cloud engineer specializing in infrastructure
+automation, cloud governance, and financial operations across
+AWS and Microsoft Azure.
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=acochisse.acochisse)
+My work focuses on building and maintaining infrastructure that
+is operationally reliable, financially accountable, and designed
+for scale.
 
-## ⚡ About Me
-Hi there! 👋
-I'm a Tulsa native and recent graduate from Holberton School Tulsa. I'm currently working in the cloud space at BOKF, where I'm gaining hands-on experience with cloud technologies and infrastructure while developing my skills in technical project management.
-🔧 What I Do
+I bring a background in software engineering and precision
+manufacturing to solving complex infrastructure problems.
 
-Infrastructure - Cloud computing, system architecture, and scalable solutions
-Technical Project Management (TPM) - Coordinating technical initiatives and cross-functional teams
-Always eager to tackle new challenges and learn emerging technologies
+## Engineering Disciplines
 
-🎵 Beyond Code
-When I'm not coding, you'll find me:
+| Discipline | Focus |
+| :--- | :--- |
+| Cloud Infrastructure | AWS, Azure, IAM, VPC, Transit Gateway |
+| Infrastructure as Code | Terraform, Terraform Cloud |
+| Platform Engineering | GitLab CI/CD, Azure DevOps, Linux |
+| FinOps | Apptio Cloudability, Cost Allocation, Chargeback |
+| Cloud Governance | Identity, Tagging, Access Management |
+| Automation | Python, PowerShell, Bash, Ansible |
 
-Discovering new music - I'm constantly exploring different genres and artists
-Collecting vinyl albums - there's something special about that analog sound
-Attending concerts - live music is where the magic happens
-Flying in DCS World - high-fidelity flight simulation and aviation enthusiast
-Gaming and movies - always up for a good story, whether interactive or cinematic
+## Professional Impact
 
-🚀 Current Focus
-I'm passionate about expanding my expertise in cloud infrastructure and technical project management. The intersection of scalable cloud systems and effective project coordination is where I thrive.
-📍 Location
-Based in Tulsa, Oklahoma and always interested in connecting with the local tech community.
+- Reduced unallocated enterprise cloud spend by 94% in three months.
+- Three years of enterprise cloud engineering experience.
+- Cross-functional cloud governance and FinOps enablement.
+- FinOps Certified Practitioner — FinOps Foundation.
 
-Feel free to reach out if you want to talk tech, share music recommendations, or discuss aviation!
+## Independent Engineering
 
+### Haven Systems
+
+*Infrastructure Engineering · Active Development*
+
+A self-hosted infrastructure initiative exploring local AI
+workloads, infrastructure automation, modular services,
+and distributed compute.
+
+### Strayfield
+
+*Linux Engineering & Interface Design · Active Development*
+
+A Linux workstation environment exploring desktop integration,
+developer tooling, and cohesive interface design.
+
+### [Windows Audio Processor Switcher](https://github.com/Acochisse/Windows-Audio-Processor-Switcher)
+
+*Systems Automation · PowerShell*
+
+A utility for managing Windows audio processors through
+device detection, configuration management, and service
+orchestration.
+
+## Beyond Engineering
+
+Aviation, music, vinyl collecting, live performances,
+science fiction, and the occasional overly ambitious
+personal engineering project.
+
+---
+
+[Personal Website](https://acochisse.github.io/Personal_Website/)
