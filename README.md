@@ -2,8 +2,6 @@
   <img src="./assets/header.svg" alt="Blake Stewart - Cloud Engineering · FinOps · Infrastructure Automation" width="100%" />
 </p>
 
-<h1 align="center">Blake Stewart</h1>
-
 <p align="center"><strong>Cloud Engineering · FinOps · Infrastructure Automation</strong></p>
 
 <p align="center">
